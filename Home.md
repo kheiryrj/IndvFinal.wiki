@@ -1,1 +1,2 @@
+# Proposal
 Using heart rate and muscle sensors, track a workout including warm-up and cool-down phases (if selected) and cardio vs. lifting. This can help people see if they are spending enough time in each phase and whether they are getting their heart rate where it should be for a good cardio workout and good muscle activation at various weights for lifting (depending on the sensitivity of that sensor; I'll have to look into that).
