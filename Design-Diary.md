@@ -5,6 +5,8 @@ I initially attempted to have user input come as integers entered into the Seria
 
 During this week, my laptop issues started affecting my Arduino board - my board now turns off randomly even when securely connected via the USB cable. As finals week went on, these outages became more frequent, until starting Thursday evening my board was off more than it was on. This was also the day that the serial input issues started interfering too much for that code to be productive, so I started a new file (ECE387finalTake2) and filmed demos in the times the board was working. However, since I was building and testing the new code piece-by-piece, the process was slow, and now at this point my board has not been on long enough to run any code for at least an hour. 
 
+The current demo is not perfect, as the Arduino did not work for long enough time segments for me to troubleshoot why the average values always appeared as 0, and I missed some of the text that I was supposed to change from the heart rate sensor for the demo, but I have changed that in the code now.
+
 ### Obstacles
 Some obstacles I encountered during this project:
 * For some reason the getBeatsPerMinute() function only worked when I declared the variable in the same line as I called the function. This did not occur to me as a potential issue for a very long time, so I wasted a lot of time troubleshooting this.
